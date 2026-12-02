@@ -29,3 +29,5 @@ elif icm < 40:
     print("usuário esta com obesidade nível 2")
 else:
     print("usuário está com obesidade morbida")
+
+
