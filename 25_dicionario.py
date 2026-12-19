@@ -22,9 +22,19 @@ while True:
     match opcao:
         case 1:
             usuario = {}
-            usuario["Nome"] = input("nome: ").strip().title()
-            usuario["Idade"] = input("idade: ").strip()
-            usuario["E-mail"] = input("e-mail ").strip()
-            usuario["CPF"] = input("CPF").strip()
-            usuario["Telefone"] = ("Telefone").strip()
-            usuario.append(usuario)
+            usuario["Nome"] = input("Nome: ").strip().title()
+            usuario["Idade"] = input("Idade: ").strip()
+            usuario["E-mail"] = input("E-mail: ").strip()
+            usuario["CPF"] = input("CPF: ").strip()
+            usuario["Telefone"] = input("Telefone: ").strip()
+            usuarios.append(usuario)
+            print("Usuário cadastrado")
+        case 2:
+            print("Lista de usuários cadastrados")
+            for usuario in usuarios:
+             print(usuario)
+            print("Saindo...")
+            break
+        case _:
+            print("Opção inválida!Tente novamente.")
+
